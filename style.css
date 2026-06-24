@@ -1,0 +1,44 @@
+* {
+    box-style: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #0d0d11;
+    color: #e2e8f0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+#game-container {
+    text-align: center;
+}
+
+#ui-layer {
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+    color: #00ffcc;
+    text-shadow: 0 0 8px rgba(0, 255, 204, 0.4);
+    margin-bottom: 5px;
+}
+
+p {
+    font-size: 0.9rem;
+    color: #94a3b8;
+}
+
+canvas {
+    background-color: #000000;
+    border: 2px solid #1e293b;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+    display: block;
+}
